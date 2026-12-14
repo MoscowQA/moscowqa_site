@@ -9,7 +9,7 @@ type: "Offline + Online"
 cover: "/static/images/events/29-infoteks-yuztech-t1.jpg"
 short_description: "Новогодний митап совместно с ИнфоТеКС, ГК «Юзтех» и ИТ-холдинг Т1. Доклады про аналитику автотестов в Allure TestOps, тестирование инвариантов, раннее нагрузочное тестирование на маленьком стенде и дрейф конфигураций на тестовых стендах."
 registration_link: "https://moscowqa.timepad.ru/event/4296093/"
-video_link: ""
+video_link: "https://my.mts-link.ru/j/infotecs/30009161909"
 photos_link: ""
 talks:
   - title: "Всё уже придумано за нас: аналитика автотестов без лишней боли"
